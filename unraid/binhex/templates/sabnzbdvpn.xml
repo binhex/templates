@@ -2,6 +2,7 @@
 <Container version="2">
     <Name>binhex-sabnzbdvpn</Name>
 	<Beta>false</Beta>
+    <Deprecated>true</Deprecated>
     <Category>Downloaders:</Category>
     <Repository>ghcr.io/binhex/arch-sabnzbdvpn</Repository>
     <Registry>https://github.com/binhex/arch-sabnzbdvpn/pkgs/container/arch-sabnzbdvpn</Registry>
@@ -14,7 +15,7 @@
     <ReadMe>https://github.com/binhex/documentation</ReadMe>
     <Support>https://forums.unraid.net/topic/44119-support-binhex-sabnzbdvpn</Support>
     <Project>http://sabnzbd.org/</Project>
-    <Overview>SABnzbd is an Open Source Binary Newsreader written in Python. It's totally free, incredibly easy to use, and works practically everywhere. SABnzbd makes Usenet as simple and streamlined as possible by automating everything we can. All you have to do is add an .nzb. This Docker includes OpenVPN and WireGuard to ensure a secure and private connection to the Internet, including use of iptables to prevent IP leakage when the tunnel is down. It also includes Privoxy to allow unfiltered access to index sites, to use Privoxy please point your application at "http://host ip:8118".</Overview>
+    <Overview>DEPRECATED - this image is retired and will be removed from the registry on 1 March 2027. Existing containers keep running but will no longer be updated. For migration options see https://github.com/binhex/documentation/blob/master/docker/various/ARCHIVE.md (Gluetun is recommended). SABnzbd is an Open Source Binary Newsreader written in Python. It's totally free, incredibly easy to use, and works practically everywhere. SABnzbd makes Usenet as simple and streamlined as possible by automating everything we can. All you have to do is add an .nzb. This Docker includes OpenVPN and WireGuard to ensure a secure and private connection to the Internet, including use of iptables to prevent IP leakage when the tunnel is down. It also includes Privoxy to allow unfiltered access to index sites, to use Privoxy please point your application at "http://host ip:8118".</Overview>
     <WebUI>http://[IP]:[PORT:8080]</WebUI>
     <TemplateURL>https://raw.githubusercontent.com/binhex/templates/main/unraid/binhex/templates/sabnzbdvpn.xml</TemplateURL>
     <Icon>https://raw.githubusercontent.com/binhex/templates/main/unraid/binhex/images/sabnzbd-icon.png</Icon>
