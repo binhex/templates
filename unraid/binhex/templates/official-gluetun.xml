@@ -48,8 +48,13 @@
     <Config Name="Variable: OPENVPN_VERBOSITY" Target="OPENVPN_VERBOSITY" Default="1|2|3|4|5|6" Description="OpenVPN verbosity level (1-6)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
     <Config Name="Variable: OPENVPN_FLAGS" Target="OPENVPN_FLAGS" Default="" Description="Space delimited OpenVPN flags to pass to openvpn" Type="Variable" Display="advanced" Required="false" Mask="false"/>
     <Config Name="Variable: OPENVPN_ROOT" Target="OPENVPN_ROOT" Default="no|yes" Description="Run OpenVPN as root" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="Variable: OPENVPN_PROCESS_USER" Target="OPENVPN_PROCESS_USER" Default="root" Description="OS user to run the OpenVPN subprocess as" Type="Variable" Display="advanced" Required="false" Mask="false"/>
     <Config Name="Variable: OPENVPN_CIPHERS" Target="OPENVPN_CIPHERS" Default="" Description="Specify a custom cipher to use (e.g. aes-256-gcm)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
     <Config Name="Variable: OPENVPN_AUTH" Target="OPENVPN_AUTH" Default="" Description="Specify a custom auth algorithm to use (e.g. sha256)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="Variable: OPENVPN_CERT" Target="OPENVPN_CERT" Default="" Description="Client certificate, base64 PEM body on a single line" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="Variable: OPENVPN_KEY" Target="OPENVPN_KEY" Default="" Description="Client private key, base64 PEM body on a single line" Type="Variable" Display="advanced" Required="false" Mask="true"/>
+    <Config Name="Variable: OPENVPN_ENCRYPTED_KEY" Target="OPENVPN_ENCRYPTED_KEY" Default="" Description="Encrypted client private key, base64 PEM body on a single line" Type="Variable" Display="advanced" Required="false" Mask="true"/>
+    <Config Name="Variable: OPENVPN_KEY_PASSPHRASE" Target="OPENVPN_KEY_PASSPHRASE" Default="" Description="Passphrase to decrypt OPENVPN_ENCRYPTED_KEY" Type="Variable" Display="advanced" Required="false" Mask="true"/>
     <Config Name="Variable: OPENVPN_MSSFIX" Target="OPENVPN_MSSFIX" Default="0" Description="Set the MSS fix parameter (0-9999, 0 to use defaults)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
     <Config Name="Variable: OPENVPN_CUSTOM_CONFIG" Target="OPENVPN_CUSTOM_CONFIG" Default="" Description="Path to custom OpenVPN configuration file for custom provider" Type="Variable" Display="advanced" Required="false" Mask="false"/>
 
@@ -73,11 +78,25 @@
     <Config Name="Variable: SERVER_NAMES" Target="SERVER_NAMES" Default="" Description="Comma separated list of server names" Type="Variable" Display="always" Required="false" Mask="false"/>
     <Config Name="Variable: SERVER_CATEGORIES" Target="SERVER_CATEGORIES" Default="" Description="Comma separated list of server categories (NordVPN)" Type="Variable" Display="always" Required="false" Mask="false"/>
 
+    <!-- Provider Server Filters -->
+    <Config Name="Variable: FREE_ONLY" Target="FREE_ONLY" Default="off|on" Description="Keep only free tier servers (ProtonVPN only)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="Variable: STREAM_ONLY" Target="STREAM_ONLY" Default="off|on" Description="Keep only streaming servers (ProtonVPN only)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="Variable: TOR_ONLY" Target="TOR_ONLY" Default="off|on" Description="Keep only Tor servers (ProtonVPN only)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="Variable: SECURE_CORE_ONLY" Target="SECURE_CORE_ONLY" Default="off|on" Description="Keep only secure core servers (ProtonVPN only)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="Variable: MULTIHOP_ONLY" Target="MULTIHOP_ONLY" Default="off|on" Description="Keep only multihop servers (ProtonVPN only)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="Variable: OWNED_ONLY" Target="OWNED_ONLY" Default="no|yes" Description="Keep only servers owned by the provider (Mullvad only)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="Variable: PORT_FORWARD_ONLY" Target="PORT_FORWARD_ONLY" Default="off|on" Description="Keep only servers able to port forward (PIA and PureVPN)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="Variable: PREMIUM_ONLY" Target="PREMIUM_ONLY" Default="off|on" Description="Keep only premium servers (VPN Secure only)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+
     <!-- Port Forwarding -->
     <Config Name="Variable: VPN_PORT_FORWARDING" Target="VPN_PORT_FORWARDING" Default="off|on" Description="Enable custom port forwarding code for supported providers" Type="Variable" Display="always" Required="false" Mask="false"/>
     <Config Name="Variable: VPN_PORT_FORWARDING_PROVIDER" Target="VPN_PORT_FORWARDING_PROVIDER" Default="" Description="Choose the custom port forwarding code to use" Type="Variable" Display="advanced" Required="false" Mask="false"/>
     <Config Name="Variable: VPN_PORT_FORWARDING_STATUS_FILE" Target="VPN_PORT_FORWARDING_STATUS_FILE" Default="/gluetun/forwarded_port" Description="File path to use for writing the forwarded port obtained" Type="Variable" Display="advanced" Required="false" Mask="false"/>
     <Config Name="Variable: VPN_PORT_FORWARDING_LISTENING_PORT" Target="VPN_PORT_FORWARDING_LISTENING_PORT" Default="" Description="Port redirection for the VPN server side port forwarded" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="Variable: VPN_PORT_FORWARDING_USERNAME" Target="VPN_PORT_FORWARDING_USERNAME" Default="" Description="Username for the port forwarding API, defaults to OPENVPN_USER" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="Variable: VPN_PORT_FORWARDING_PASSWORD" Target="VPN_PORT_FORWARDING_PASSWORD" Default="" Description="Password for the port forwarding API, defaults to OPENVPN_PASSWORD" Type="Variable" Display="advanced" Required="false" Mask="true"/>
+    <Config Name="Variable: VPN_PORT_FORWARDING_UP_COMMAND" Target="VPN_PORT_FORWARDING_UP_COMMAND" Default="" Description="Shell command to run once port forwarding is set up" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="Variable: VPN_PORT_FORWARDING_DOWN_COMMAND" Target="VPN_PORT_FORWARDING_DOWN_COMMAND" Default="" Description="Shell command to run once port forwarding is torn down" Type="Variable" Display="advanced" Required="false" Mask="false"/>
 
     <!-- Firewall Configuration -->
     <Config Name="Variable: FIREWALL_VPN_INPUT_PORTS" Target="FIREWALL_VPN_INPUT_PORTS" Default="" Description="Comma separated list of ports to allow from the VPN server side" Type="Variable" Display="always" Required="false" Mask="false"/>
@@ -127,9 +146,9 @@
 
     <!-- Health Check -->
     <Config Name="Variable: HEALTH_TARGET_ADDRESSES" Target="HEALTH_TARGET_ADDRESSES" Default="google.com:443" Description="Comma-separated addresses to ping on every internal health check (replaces HEALTH_TARGET_ADDRESS)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
-    <Config Name="Variable: HEALTH_VPN_DURATION_INITIAL" Target="HEALTH_VPN_DURATION_INITIAL" Default="6s" Description="Initial duration to wait for the VPN to be ready" Type="Variable" Display="advanced" Required="false" Mask="false"/>
-    <Config Name="Variable: HEALTH_VPN_DURATION_ADDITION" Target="HEALTH_VPN_DURATION_ADDITION" Default="5s" Description="Additional duration to add for each consecutive VPN failure" Type="Variable" Display="advanced" Required="false" Mask="false"/>
-    <Config Name="Variable: HEALTH_SUCCESS_WAIT_DURATION" Target="HEALTH_SUCCESS_WAIT_DURATION" Default="5s" Description="Duration to wait after a success check" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="Variable: HEALTH_ICMP_TARGET_IPS" Target="HEALTH_ICMP_TARGET_IPS" Default="1.1.1.1,8.8.8.8" Description="Comma-separated IP addresses to ICMP ping every minute after connecting, extra addresses are fallbacks" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="Variable: HEALTH_RESTART_VPN" Target="HEALTH_RESTART_VPN" Default="on|off" Description="Restart the VPN when health checks fail (auto healing)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="Variable: HEALTH_SMALL_CHECK_TYPE" Target="HEALTH_SMALL_CHECK_TYPE" Default="icmp|dns" Description="Type of the small health check run every minute after connecting" Type="Variable" Display="advanced" Required="false" Mask="false"/>
     <Config Name="Variable: HEALTH_SERVER_ADDRESS" Target="HEALTH_SERVER_ADDRESS" Default="127.0.0.1:9999" Description="Internal health check server listening address" Type="Variable" Display="advanced" Required="false" Mask="false"/>
 
     <!-- Updater -->
