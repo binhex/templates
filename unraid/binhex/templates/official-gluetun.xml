@@ -41,7 +41,7 @@
     <Config Name="Variable: OPENVPN_USER" Target="OPENVPN_USER" Default="" Description="OpenVPN username (required for OpenVPN)" Type="Variable" Display="always" Required="false" Mask="false"/>
     <Config Name="Variable: OPENVPN_PASSWORD" Target="OPENVPN_PASSWORD" Default="" Description="OpenVPN password (required for OpenVPN)" Type="Variable" Display="always" Required="false" Mask="true"/>
     <Config Name="Variable: OPENVPN_PROTOCOL" Target="OPENVPN_PROTOCOL" Default="udp|tcp" Description="Network protocol to use for OpenVPN" Type="Variable" Display="always" Required="false" Mask="false"/>
-    <Config Name="Variable: OPENVPN_VERSION" Target="OPENVPN_VERSION" Default="2.6|2.5" Description="Set the OpenVPN version to run" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="Variable: OPENVPN_VERSION" Target="OPENVPN_VERSION" Default="2.5|2.6|2.7" Description="Set the OpenVPN version to run" Type="Variable" Display="advanced" Required="false" Mask="false"/>
     <Config Name="Variable: OPENVPN_ENDPOINT_IP" Target="OPENVPN_ENDPOINT_IP" Default="" Description="Specify a target VPN server IP address to use" Type="Variable" Display="advanced" Required="false" Mask="false"/>
     <Config Name="Variable: OPENVPN_ENDPOINT_PORT" Target="OPENVPN_ENDPOINT_PORT" Default="" Description="Specify a target VPN server port number to use" Type="Variable" Display="advanced" Required="false" Mask="false"/>
     <Config Name="Variable: OPENVPN_VERBOSITY" Target="OPENVPN_VERBOSITY" Default="1|2|3|4|5|6" Description="OpenVPN verbosity level (1-6)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
