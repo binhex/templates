@@ -117,7 +117,6 @@
 
     <!-- Blocks -->
     <Config Name="Variable: BLOCK_MALICIOUS" Target="BLOCK_MALICIOUS" Default="on|off" Description="Block malicious hostnames and IPs with Unbound" Type="Variable" Display="always" Required="false" Mask="false"/>
-    <Config Name="Variable: BLOCK_SURVEILLANCE" Target="BLOCK_SURVEILLANCE" Default="off|on" Description="Block surveillance hostnames and IPs with Unbound" Type="Variable" Display="always" Required="false" Mask="false"/>
     <Config Name="Variable: BLOCK_ADS" Target="BLOCK_ADS" Default="off|on" Description="Block ads hostnames and IPs with Unbound" Type="Variable" Display="always" Required="false" Mask="false"/>
 
     <!-- HTTP Proxy -->
