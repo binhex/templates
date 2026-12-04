@@ -84,7 +84,7 @@
     <Config Name="Variable: SECURE_CORE_ONLY" Target="SECURE_CORE_ONLY" Default="off|on" Description="Keep only secure core servers (ProtonVPN only)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
     <Config Name="Variable: MULTIHOP_ONLY" Target="MULTIHOP_ONLY" Default="off|on" Description="Keep only multihop servers (ProtonVPN only)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
     <Config Name="Variable: OWNED_ONLY" Target="OWNED_ONLY" Default="no|yes" Description="Keep only servers owned by the provider (Mullvad only)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
-    <Config Name="Variable: PORT_FORWARD_ONLY" Target="PORT_FORWARD_ONLY" Default="off|on" Description="Keep only servers able to port forward (PIA and PureVPN)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
+    <Config Name="Variable: PORT_FORWARD_ONLY" Target="PORT_FORWARD_ONLY" Default="off|on" Description="Keep only servers able to port forward (ProtonVPN, PIA and PureVPN)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
     <Config Name="Variable: PREMIUM_ONLY" Target="PREMIUM_ONLY" Default="off|on" Description="Keep only premium servers (VPN Secure only)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
 
     <!-- Port Forwarding -->
