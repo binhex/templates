@@ -157,7 +157,7 @@
     <Config Name="Variable: STORAGE_SERVERS_DIRECTORY_PATH" Target="STORAGE_SERVERS_DIRECTORY_PATH" Default="/gluetun/servers/" Description="Path to store servers.json file (empty to disable caching)" Type="Variable" Display="advanced" Required="false" Mask="false"/>
 
     <!-- General Configuration -->
-		<Config Name="Variable: TZ" Target="TZ" Default="" Description="Specify a timezone to use to have correct log times. i.e. Europe/London" Type="Variable" Display="always" Required="false" Mask="false"/>
+    <Config Name="Variable: TZ" Target="TZ" Default="" Description="Specify a timezone to use to have correct log times. i.e. Europe/London" Type="Variable" Display="always" Required="false" Mask="false"/>
     <Config Name="Variable: PUID" Target="PUID" Default="99" Description="User ID to run as non root" Type="Variable" Display="advanced" Required="false" Mask="false"/>
     <Config Name="Variable: PGID" Target="PGID" Default="100" Description="Group ID to run as non root" Type="Variable" Display="advanced" Required="false" Mask="false"/>
     <Config Name="Variable: PUBLICIP_ENABLED" Target="PUBLICIP_ENABLED" Default="true" Description="Check for public IP address information on VPN connection" Type="Variable" Display="advanced" Required="false" Mask="false"/>
