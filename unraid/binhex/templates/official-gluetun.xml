@@ -23,8 +23,8 @@
     <Date>1970-01-01</Date>
     <Changes></Changes>
 
-		<!-- Container Paths -->
-		<Config Name="Path: /gluetun" Target="/gluetun" Default="/mnt/cache/appdata/gluetun" Mode="rw" Description="This is the container path to store gluetun related configuration." Type="Path" Display="always" Required="false" Mask="false"/>
+    <!-- Container Paths -->
+    <Config Name="Path: /gluetun" Target="/gluetun" Default="/mnt/cache/appdata/gluetun" Mode="rw" Description="This is the container path to store gluetun related configuration." Type="Path" Display="always" Required="false" Mask="false"/>
 
 		<!-- Container Ports -->
     <Config Name="Port: HTTP Control Server Port" Target="8000" Default="8000" Mode="tcp" Description="HTTP Control Server port" Type="Port" Display="always" Required="false" Mask="false"/>
