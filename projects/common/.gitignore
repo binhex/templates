@@ -41,6 +41,7 @@ scratch*
 # folders
 ####
 
+
 # ignore all dot folders
 .*/
 
