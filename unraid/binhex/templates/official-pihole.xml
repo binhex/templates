@@ -22,7 +22,7 @@
     <DonateImg>https://www.paypal.com/en_US/i/btn/btn_donate_SM.gif</DonateImg>
     <Date>1970-01-01</Date>
     <Changes></Changes>
-    <Config Name="Port: Web Interface" Target="80" Default="8155" Mode="tcp" Description="This is the Web UI port for the application." Type="Port" Display="always" Required="true" Mask="false"/>
+    <Config Name="Port: Web Interface" Target="8155" Default="8155" Mode="tcp" Description="This is the Web UI port for the application." Type="Port" Display="always" Required="true" Mask="false"/>
     <Config Name="Port: DNS TCP" Target="53" Default="53" Mode="tcp" Description="This is the TCP port for Name Resolution." Type="Port" Display="always" Required="true" Mask="false"/>
     <Config Name="Port: DNS UDP" Target="53" Default="53" Mode="udp" Description="This is the UDP port for Name Resolution." Type="Port" Display="always" Required="true" Mask="false"/>
     <Config Name="Port: Network Discovery UDP" Target="67" Default="67" Mode="udp" Description="This is the UDP network discovery port." Type="Port" Display="always" Required="true" Mask="false"/>

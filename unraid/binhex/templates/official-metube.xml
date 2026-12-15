@@ -23,7 +23,7 @@
     <Date>1970-01-01</Date>
     <Changes></Changes>
 
-    <Config Name="Port: Web Interface" Target="8081" Default="8333" Mode="tcp" Description="This is the TCP port for the WebUI" Type="Port" Display="always" Required="true" Mask="false"/>
+    <Config Name="Port: Web Interface" Target="8333" Default="8333" Mode="tcp" Description="This is the TCP port for the WebUI" Type="Port" Display="always" Required="true" Mask="false"/>
 
     <Config Name="Variable: CUSTOM_DIRS" Target="CUSTOM_DIRS" Default="true|false" Description="Whether to enable downloading videos into custom directories" Type="Variable" Display="always" Required="false" Mask="false"/>
     <Config Name="Variable: DOWNLOAD_MODE" Target="DOWNLOAD_MODE" Default="sequential|concurrent|limited" Description="Controls how downloads are scheduled and executed" Type="Variable" Display="always" Required="false" Mask="false"/>

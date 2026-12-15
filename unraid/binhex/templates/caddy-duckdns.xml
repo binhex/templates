@@ -2,7 +2,7 @@
 <Container version="2">
     <Name>binhex-caddy-duckdns</Name>
     <Beta>false</Beta>
-    <Category>Network:Web:</Category>
+    <Category>Cloud: Productivity: Tools:Utilities</Category>
     <Repository>ghcr.io/binhex/arch-caddy-duckdns</Repository>
     <Registry>https://github.com/binhex/arch-caddy-duckdns/pkgs/container/arch-caddy-duckdns</Registry>
     <Network>bridge</Network>
