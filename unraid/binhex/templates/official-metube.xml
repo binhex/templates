@@ -14,7 +14,7 @@
     <Support>https://github.com/alexta69/metube/issues</Support>
     <Project>https://github.com/alexta69/metube</Project>
     <Overview>MeTube is a web GUI for youtube-dl with playlist support. Allows you to download videos from YouTube and dozens of other sites. Features: Download videos from YouTube, Vimeo, and many other sites, Queue downloads and track progress, Playlist support, Dark/light themes, Custom output directories, Audio-only downloads, and much more.</Overview>
-    <WebUI>http://[IP]:[PORT:8333]/</WebUI>
+    <WebUI>http://[IP]:[PORT:8081]/</WebUI>
     <TemplateURL>https://raw.githubusercontent.com/binhex/templates/main/unraid/binhex/templates/official-metube.xml</TemplateURL>
     <Icon>https://raw.githubusercontent.com/binhex/templates/main/unraid/binhex/images/official-metube-icon.png</Icon>
     <DonateText>If you appreciate my work, then please consider buying me a beer :D</DonateText>
@@ -23,7 +23,7 @@
     <Date>1970-01-01</Date>
     <Changes></Changes>
 
-    <Config Name="Port: Web Interface" Target="8333" Default="8333" Mode="tcp" Description="This is the TCP port for the WebUI" Type="Port" Display="always" Required="true" Mask="false"/>
+    <Config Name="Port: Web Interface" Target="8081" Default="8081" Mode="tcp" Description="This is the TCP port for the WebUI" Type="Port" Display="always" Required="true" Mask="false"/>
 
     <Config Name="Variable: CUSTOM_DIRS" Target="CUSTOM_DIRS" Default="true|false" Description="Whether to enable downloading videos into custom directories" Type="Variable" Display="always" Required="false" Mask="false"/>
     <Config Name="Variable: DOWNLOAD_MODE" Target="DOWNLOAD_MODE" Default="sequential|concurrent|limited" Description="Controls how downloads are scheduled and executed" Type="Variable" Display="always" Required="false" Mask="false"/>
